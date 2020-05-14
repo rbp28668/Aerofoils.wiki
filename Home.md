@@ -7,4 +7,4 @@ Hardware is roughly:
 * Power supplies from China (Banggood to be precise)
 * Controller built around a [Teensy 3.2](https://www.pjrc.com/store/teensy32.html) Output pins buffered with transistors to ensure there's a full drive, to allow me to have LEDs to see what's happening and to isolate the Teensy a bit.
 
-
+The Arduino code is discussed a bit further in the Arduino page.
